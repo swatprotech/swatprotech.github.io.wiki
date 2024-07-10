@@ -1,4 +1,4 @@
-## Step-by-Step Guide to Check Out a New Branch
+## I. Step-by-Step Guide to Check Out a New Branch
 
 1. Open Terminal (or Git Bash):
 Open your terminal (Mac/Linux) or Git Bash (Windows).
@@ -39,7 +39,7 @@ git branch
 ```
 The current branch will be highlighted with an asterisk (*).
 
-## Pull Request Creation
+## II. Pull Request Creation
 
 1. Commit Your Changes
   First, make sure all your changes are staged for commit. Use the following commands:
@@ -122,3 +122,32 @@ After merging, you may want to delete the branch to keep your repository clean.
   4. Address feedback and push changes if needed.
   5. Merge the Pull Request once approved.
   6. Delete the branch if desired.
+
+## III. Sync feature branch with main branch
+
+Take an example that your feature branch is named: "TAPI-3-Develop-CRUD-APIs-for-CpKyc"
+
++ Fetch the latest changes from the remote repository:
+```sh
+git fetch origin
+```
++ If you are **`not`** already inside your feature branch, then do checkout, else **`skip`** this step.
+```sh
+git checkout TAPI-3-Develop-CRUD-APIs-for-CpKyc
+```
++ Merge the main branch into your feature branch:
+```sh
+git merge origin/main
+```
++ Resolve any merge conflicts if necessary, then add resolved files:
+```sh
+git add path/to/resolved/file
+```
++ Commit the merge:
+```sh
+git commit
+```
+Push the updated feature branch to the remote repository:
+```sh
+git push origin TAPI-3-Develop-CRUD-APIs-for-CpKyc
+```
