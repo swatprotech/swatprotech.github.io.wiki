@@ -8,6 +8,15 @@ sadmin
 ├── package.json
 ├── postcss.config.js
 ├── public
+│   ├── images
+│   │   ├── favicons
+│   │   │   ├── ...
+│   │   │   ├── favicon.ico
+│   │   │   └── ...
+│   │   └── logo
+│   │       ├── ...
+│   │       ├── swatpro-logo.png
+│   │       └── ...
 │   └── index.html
 ├── src
 │   ├── App.jsx
@@ -16,8 +25,12 @@ sadmin
 │   │   └── tapiConfig.js
 │   ├── features
 │   │   ├── layout
+│   │   │   └── components
+│   │   │       ├── LoginFooter.jsx
+│   │   │       └── LoginHeader.jsx
 │   │   ├── login
 │   │   │   ├── components
+│   │   │   │   └── LoginForm.jsx
 │   │   │   ├── containers
 │   │   │   │   └── LoginPage.jsx
 │   │   │   ├── hooks
@@ -26,13 +39,12 @@ sadmin
 │   │   │   ├── routes
 │   │   │   ├── services
 │   │   │   └── styles
-│   │   ├── shared
-│   │   │   ├── hooks
-│   │   │   │   ├── useAuth.js
-│   │   │   │   └── useFetch.js
-│   │   │   └── services
-│   │   │       └── apiService.js
-│   │   └── users
+│   │   └── shared
+│   │       ├── hooks
+│   │       │   ├── useAuth.js
+│   │       │   └── useFetch.js
+│   │       └── services
+│   │           └── apiService.js
 │   ├── index.jsx
 │   ├── routes.jsx
 │   ├── store
