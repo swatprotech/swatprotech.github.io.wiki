@@ -146,7 +146,7 @@ sadmin
 * **tailwind.config.js:** Configuration for Tailwind CSS.
 
 
-## Work/Call Flow 
+## 3. Work/Call Flow 
 **1.  **sadmin/public/index.html:****
 
 The main HTML file that gets served. Contains a root `<div>` with an `id `of root where the React application will be mounted.
