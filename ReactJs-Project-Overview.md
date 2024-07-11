@@ -1,6 +1,6 @@
 ## 1. Project Folder Structure
-###  SAdmin Frontend
 
+### SAdmin Frontend
 
 ```plaintext
 sadmin
@@ -58,6 +58,7 @@ sadmin
 │       └── tailwind.css
 └── tailwind.config.js
 
+```
 
 ## 2.  Explanation of Project Structure
 * **.env:** Environment variables for the project.
@@ -146,39 +147,30 @@ sadmin
 
 
 ## Work/Call Flow 
-1. **sadmin/public/index.html:**
-The main HTML file that gets served. Contains a root <div> 
-with an id of root where the React application will be mounted.
+**1.  **sadmin/public/index.html:****
 
-2. **sadmin/src/index.jsx:**
+The main HTML file that gets served. Contains a root `<div>` with an `id `of root where the React application will be mounted.
+
+**2. **sadmin/src/index.jsx:****
+
 Entry point for the React application. It imports the necessary modules and renders the App component into the root div defined in index.html using ReactDOM.render.
 
-3. **sadmin/src/App.jsx:**
+**3. **sadmin/src/App.jsx:****
+
 The root component of the application. It renders the AppRoutes component which contains the route definitions for the application.
 
-4. **sadmin/src/routes.jsx:**
+**4. **sadmin/src/routes.jsx:****
+
 Defines the routes for the application using react-router-dom. Sets up the Router and Routes, defining which component should be rendered for each route.
 For example, renders the LoginPage component when the URL path is /login.
 
-5. **sadmin/src/features/login/containers/LoginPage.jsx:**
+**5. **sadmin/src/features/login/containers/LoginPage.jsx:****
+
 The main container component for the login page. Renders the LoginForm component within a styled container.
 
-6. **sadmin/src/features/login/components/LoginForm.jsx:**
+**6. **sadmin/src/features/login/components/LoginForm.jsx:****
+
 The form component for logging in. Includes the form fields and handles the form submission.
 Example Call Flow for a Login Request
-
-7. **User navigates to /login:**
-The browser loads index.html, which contains the root div.
-index.jsx mounts the App component into the root div.
-App.jsx renders the AppRoutes component.
-AppRoutes matches the /login route and renders the LoginPage component.
-User submits the login form:
-
-
-
-The LoginForm component captures the form submission event.
-The form data is passed to the useAuth hook, which handles the login logic.
-The useAuth hook calls the authService to send a login request to the API.
-API response:
 
 
