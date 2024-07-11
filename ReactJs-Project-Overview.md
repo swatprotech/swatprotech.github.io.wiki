@@ -33,17 +33,14 @@ sadmin
 │   │   │   ├── containers
 │   │   │   │   └── LoginPage.jsx
 │   │   │   ├── hooks
-│   │   │   │   └── useAuth.js
 │   │   │   ├── models
 │   │   │   ├── redux
-│   │   │   │   ├── authSlice.js
-│   │   │   │   └── index.js
 │   │   │   ├── routes
 │   │   │   ├── services
-│   │   │   │   └── authService.js
 │   │   │   └── styles
 │   │   └── shared
 │   │       ├── hooks
+│   │       │   ├── useAuth.js
 │   │       │   └── useFetch.js
 │   │       └── services
 │   │           └── apiService.js
