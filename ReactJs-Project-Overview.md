@@ -1,4 +1,4 @@
-#1. Project Structure
+# Project Structure
 sadmin
 ├── .env
 ├── README.md
@@ -55,7 +55,7 @@ sadmin
 └── tailwind.config.js
 
 
-
+# Explanation of Project Structure
 **.env:** Environment variables for the project.
 
 **README.md:** Documentation for the project.
@@ -106,9 +106,9 @@ sadmin
 
 **authSlice.js:** Slice for managing authentication state.
 
-**routes: **Routes related to the login feature (if any).
+**routes:** Routes related to the login feature (if any).
 
-**services: **Services related to the login feature.
+**services:** Services related to the login feature.
 
 **authService.js:** Service for handling authentication requests.
 
