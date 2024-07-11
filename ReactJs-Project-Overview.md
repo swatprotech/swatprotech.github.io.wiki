@@ -1,4 +1,4 @@
-## Project Folder Structure
+## 1. Project Folder Structure
 
 
 sadmin
@@ -57,7 +57,7 @@ sadmin
 └── tailwind.config.js
 
 
-##  Explanation of Project Structure
+## 2.  Explanation of Project Structure
 **.env:** Environment variables for the project.
 
 **README.md:** Documentation for the project.
