@@ -1,6 +1,4 @@
-## 1. Project Folder Structure or Architecture
-
-```plaintext
+ 1.Project Folder Structure or Architecture
 
 sadmin
 ├── .env
@@ -54,5 +52,5 @@ sadmin
 │       └── tailwind.css
 └── tailwind.config.js
 
-```
+
 
