@@ -145,7 +145,7 @@ sadmin
 
 ## Work/Call Flow 
 1. **sadmin/public/index.html:**
-The main HTML file that gets served. Contains a root <div> with an id of root where the React application will be mounted.
+The main HTML file that gets served. Contains a root "<div>" with an id of root where the React application will be mounted.
 
 2. **sadmin/src/index.jsx:**
 Entry point for the React application. It imports the necessary modules and renders the App component into the root div defined in index.html using ReactDOM.render.
