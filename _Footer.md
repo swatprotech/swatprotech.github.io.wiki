@@ -12,11 +12,11 @@
 
 **App.jsx:** The root component of the application.
 
-**config: **Configuration files for the application.
+**config:** Configuration files for the application.
 
 **appConfig.js:** General configuration settings.
 
-**tapiConfig.js: **Configuration for the API.
+**tapiConfig.js:** Configuration for the API.
 
 **features:** Contains all feature-specific code, organized by feature.
 
@@ -42,7 +42,7 @@
 
 **useAuth.js:** Hook for managing authentication state.
 
-**models: **Data models related to the login feature (if any).
+**models:** Data models related to the login feature (if any).
 
 **redux: **Redux-related code for the login feature.
 
