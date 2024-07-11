@@ -1,4 +1,4 @@
-# Project Structure
+## Project Structure
 sadmin
 ├── .env
 ├── README.md
@@ -55,7 +55,7 @@ sadmin
 └── tailwind.config.js
 
 
-# Explanation of Project Structure
+##  Explanation of Project Structure
 **.env:** Environment variables for the project.
 
 **README.md:** Documentation for the project.
