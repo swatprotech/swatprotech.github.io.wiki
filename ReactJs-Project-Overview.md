@@ -58,89 +58,89 @@ sadmin
 
 
 ## 2.  Explanation of Project Structure
-**.env:** Environment variables for the project.
+* **.env:** Environment variables for the project.
 
-**README.md:** Documentation for the project.
+* **README.md:** Documentation for the project.
 
-**package.json:** Contains project dependencies and scripts.
+* **package.json:** Contains project dependencies and scripts.
 
-**postcss.config.js:** Configuration for PostCSS, used by Tailwind CSS.
+* **postcss.config.js:** Configuration for PostCSS, used by Tailwind CSS.
 
-**public:** Contains static assets like images and the main HTML template (index.html).
+* **public:** Contains static assets like images and the main HTML template (index.html).
 
-**src:** The source code for the project.
+* **src:** The source code for the project.
 
-**App.jsx:** The root component of the application.
+* **App.jsx:** The root component of the application.
 
-**config:** Configuration files for the application.
+* **config:** Configuration files for the application.
 
-**appConfig.js:** General configuration settings.
+* **appConfig.js:** General configuration settings.
 
-**tapiConfig.js:** Configuration for the API.
+* **tapiConfig.js:** Configuration for the API.
 
-**features:** Contains all feature-specific code, organized by feature.
+* **features:** Contains all feature-specific code, organized by feature.
 
-**layout:** Components related to the layout of the application.
+* **layout:** Components related to the layout of the application.
 
-**components:** Reusable components related to layout.
+* **components:** Reusable components related to layout.
 
-**LoginFooter.jsx:** Footer component for the login page.
+* **LoginFooter.jsx:** Footer component for the login page.
 
-**LoginHeader.jsx:** Header component for the login page.
+* **LoginHeader.jsx:** Header component for the login page.
 
-**login:** Contains all code related to the login feature.
+* **login:** Contains all code related to the login feature.
 
-**components:** Reusable components for the login feature.
+* **components:** Reusable components for the login feature.
 
-**LoginForm.jsx:** The form component for logging in.
+* **LoginForm.jsx:** The form component for logging in.
 
-**containers:** Container components for the login feature.
+* **containers:** Container components for the login feature.
 
-**LoginPage.jsx:** The main login page component.
+* **LoginPage.jsx:** The main login page component.
 
-**hooks:** Custom hooks for the login feature.
+* **hooks:** Custom hooks for the login feature.
 
-**useAuth.js:** Hook for managing authentication state.
+* **useAuth.js:** Hook for managing authentication state.
 
-**models:** Data models related to the login feature (if any).
+* **models:** Data models related to the login feature (if any).
 
-**redux:** Redux-related code for the login feature.
+* **redux:** Redux-related code for the login feature.
 
-**authSlice.js:** Slice for managing authentication state.
+* **authSlice.js:** Slice for managing authentication state.
 
-**routes:** Routes related to the login feature (if any).
+* **routes:** Routes related to the login feature (if any).
 
-**services:** Services related to the login feature.
+* **services:** Services related to the login feature.
 
-**authService.js:** Service for handling authentication requests.
+* **authService.js:** Service for handling authentication requests.
 
-**styles:** Styles specific to the login feature.
+* **styles:** Styles specific to the login feature.
 
-**shared:** Shared code that can be used across different features.
+* **shared:** Shared code that can be used across different features.
 
-**hooks:** Custom hooks that can be used across the application.
+* **hooks:** Custom hooks that can be used across the application.
 
-**useFetch.js:** Hook for making API requests.
+* **useFetch.js:** Hook for making API requests.
 
-**services:** Shared services.
+* **services:** Shared services.
 
-**apiService.js:** Service for making API requests.
+* **apiService.js:** Service for making API requests.
 
-**index.jsx:** Entry point for the React application.
+* **index.jsx:** Entry point for the React application.
 
-**routes.jsx:** Defines the routes for the application.
+* **routes.jsx:** Defines the routes for the application.
 
-**store:** Redux store configuration.
+* **store:** Redux store configuration.
 
-**store.js:** Configures the Redux store.
+* **store.js:** Configures the Redux store.
 
-**styles:** Global styles for the application.
+* **styles:** Global styles for the application.
 
-**global.css:** Global CSS styles.
+* **global.css:** Global CSS styles.
 
-**tailwind.css:** Tailwind CSS styles.
+* **tailwind.css:** Tailwind CSS styles.
 
-**tailwind.config.js:** Configuration for Tailwind CSS.
+* **tailwind.config.js:** Configuration for Tailwind CSS.
 
 
 ## Work/Call Flow 
