@@ -1,6 +1,6 @@
 ## 1. Project Folder Structure
 
-### SAdmin Frontend
+### System Admin Frontend
 
 ```plaintext
 sadmin
