@@ -23,7 +23,7 @@ sadmin
 │   ├── App.jsx
 │   ├── config
 │   │   ├── appConfig.js
-│   │   └── tapiConfig.js
+│   │   └── apiConfig.js
 │   ├── features
 │   │   ├── layout
 │   │   │   └── components
@@ -79,7 +79,7 @@ sadmin
 
 * **appConfig.js:** General configuration settings.
 
-* **tapiConfig.js:** Configuration for the API.
+* **apiConfig.js:** Configuration for the API.
 
 * **features:** Contains all feature-specific code, organized by feature.
 
