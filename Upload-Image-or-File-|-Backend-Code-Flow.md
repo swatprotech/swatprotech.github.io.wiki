@@ -30,7 +30,7 @@ This document outlines the call flow and functionality of the image or file uplo
                            v
 +--------------------------------------------------------+
 |                ImgOrFileUploadHelper                   |
-|              saveImgOrFile() method                    |
+|   saveImgOrFile() <---> optimizeAndConvertImage() func |
 +--------------------------+-----------------------------+
                            |
                            v
