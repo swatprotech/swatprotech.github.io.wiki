@@ -164,7 +164,7 @@ OR You can use Postman to test the API like give below :
 
 ### **Example** 
 
-![Postman API call Example]("https://github.com/user-attachments/assets/92f3f5e1-fb74-4c6e-a90c-353ef48504b9")
+![Postman API call Example](https://github.com/user-attachments/assets/92f3f5e1-fb74-4c6e-a90c-353ef48504b9)
 
 
 
