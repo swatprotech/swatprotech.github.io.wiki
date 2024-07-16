@@ -1,5 +1,3 @@
-# Image/File Upload Flow Documentation
-
 This document outlines the call flow and functionality of the image or file upload process in the Laravel application, detailing each code block involved in the process.
 
 ## Call Flow Overview
