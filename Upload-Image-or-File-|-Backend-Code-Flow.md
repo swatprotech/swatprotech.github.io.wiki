@@ -156,7 +156,7 @@ To upload an image or file, you would execute the following curl command:
 ```bash
 curl --location 'http://localhost:8000/tapi/v1/tenants/kyc/1/uploadimgorfile' \
 --header 'Authorization: ••••••' \
---form 'file=@"/Users/prady/Downloads/pujosamiti-stamp.png"' \
+--form 'file=@"/Users/UserName/Downloads/sample_photo.png"' \
 --form 'urlfield_name="photo1_url"'
 ```
 
