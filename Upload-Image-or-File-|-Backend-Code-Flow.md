@@ -6,20 +6,20 @@ This document outlines the call flow and functionality of the image or file uplo
 
 ```plaintext
 +--------------------------------------------------------+
-|                       HTTP Request                      |
+|                       HTTP Request                     |
 |         POST /{id}/uploadimgorfile                     |
 |                (TenantKycRoutes.php)                   |
 +--------------------------+-----------------------------+
                            |
                            v
 +--------------------------------------------------------+
-|                 TenantKycController                     |
-|               uploadImgOrFile() method                  |
+|                 TenantKycController                    |
+|               uploadImgOrFile() method                 |
 +--------------------------+-----------------------------+
                            |
                            v
 +--------------------------------------------------------+
-|          UploadImgOrFileRequest Validation              |
+|          UploadImgOrFileRequest Validation             |
 |                   (UploadImgOrFileRequest.php)         |
 +--------------------------+-----------------------------+
                            |
@@ -32,20 +32,20 @@ This document outlines the call flow and functionality of the image or file uplo
                            v
 +--------------------------------------------------------+
 |                ImgOrFileUploadHelper                   |
-|              saveImgOrFile() method                     |
+|              saveImgOrFile() method                    |
 +--------------------------+-----------------------------+
                            |
                            v
 +--------------------------------------------------------+
-|                TenantKycRepository                      |
-|                  find() and update() methods            |
+|                TenantKycRepository                     |
+|                  find() and update() methods           |
 +--------------------------+-----------------------------+
                            |
                            v
-+--------------------------------------------------------+
++---------------------------------------------------------+
 |                     Database Update                     |
 |         Updates the tenant_kyc record with the file URL |
-+--------------------------------------------------------+
++---------------------------------------------------------+
 ```
 
 ## Detailed Breakdown of Each Component
