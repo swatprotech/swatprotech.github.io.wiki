@@ -1,4 +1,4 @@
-This document outlines the call flow and functionality of the image or file upload process in the Laravel application, detailing each code block involved in the process. It takes `photo1_url` field of `tenant_kyc` table as example. For all other image or file uploads same process/code flow should be used.
+This document outlines the call flow and functionality of the image or file upload process in the Laravel application, detailing each code block involved in the process. It takes **`photo1_url`** field of **`tenant_kyc`** table as example. For all other image or file uploads same process/code flow should be used.
 
 ## Call Flow Overview
 
