@@ -163,10 +163,9 @@ curl --location 'http://localhost:8000/tapi/v1/tenants/kyc/1/uploadimgorfile' \
 OR You can use Postman to test the API like give below : 
 
 ### **Example** 
-```
+
 ![Postman API call Example](https://github.com/user-attachments/assets/273cb942-88c2-422a-b95e-f798c707fcf8)
 
-```
 
 **Expected Response**:
 
