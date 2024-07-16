@@ -186,6 +186,10 @@ Throughout the process, various logging statements provide insight into the flow
 [2024-07-16 11:33:33] local.INFO: TenantKyc uploadImgOrFile method response from TenantKycController:  {"photo1_url":"/storage/files/tenantkycs/tenantkyc1/photo1_1.jpeg"} 
 ```
 
+### **Note** 
+```plaintext
+Use this Method for uploading any type of file , you just have to give the file and with the field name as shown in the example above
+```
 ---
 
 ## Conclusion
