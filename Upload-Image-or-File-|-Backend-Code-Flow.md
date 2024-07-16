@@ -183,6 +183,12 @@ Throughout the process, various logging statements provide insight into the flow
 
 ```plaintext
 [2024-07-16 11:33:33] local.DEBUG: Validating file upload request data in UploadImgOrFileRequest  
+[2024-07-16 11:33:33] local.DEBUG: Uploading a file for TenantKyc with ID: 1 in TenantKycController  
+[2024-07-16 11:33:33] local.INFO: Uploading file for TenantKyc in TenantKycService {"id":1,"userContext":{"userId":1,"tenantId":null,"loginId":"sys"}} 
+[2024-07-16 11:33:33] local.DEBUG: Finding a TenantKyc with ID {"id":1,"userContext":{"userId":1,"tenantId":null,"loginId":"sys"}} 
+[2024-07-16 11:33:33] local.DEBUG: ImgOrFileUploadHelper->saveImgOrFile  
+[2024-07-16 11:33:33] local.DEBUG: ImgOrFileUploadHelper->optimizeAndConvertImage  
+[2024-07-16 11:33:33] local.DEBUG: Updating a TenantKyc in the database {"id":1,"data":{"photo1_url":"/storage/files/tenantkycs/tenantkyc1/photo1_1.jpeg"},"userContext":{"userId":1,"tenantId":null,"loginId":"sys"}} 
 [2024-07-16 11:33:33] local.INFO: TenantKyc uploadImgOrFile method response from TenantKycController:  {"photo1_url":"/storage/files/tenantkycs/tenantkyc1/photo1_1.jpeg"} 
 ```
 
